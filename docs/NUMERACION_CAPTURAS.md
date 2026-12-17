@@ -23,3 +23,5 @@ Estado comprobado 2026-12-17T19:14:33.215130+00:00: 51 PNG; máximo 058; ausente
 ## Cierre verificado — 2026-12-17T19:40:12.740747+00:00
 
 Esta actualización sustituye los pendientes históricos anteriores:056–058 conservadas;059 reproducción limpia aprobada;060 repositorio público. Total53PNG, máximo060 y los mismos siete saltos iniciales. Código público: https://github.com/joel1251/lumina-streaming-exam . Reproducción real32/32 y41/41 sobre base nueva; sin .env copiado; resultados e integridad en evidence/resultados. No repetir pruebas ya completadas. Informe a cargo del estudiante.
+
+Actualizacion:061 demuestra el nuevo repositorio con apellido Romero. Total54PNG, maximo061; se conservan los mismos siete saltos y todos los originales.

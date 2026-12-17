@@ -1,6 +1,6 @@
 # Guía final de capturas del examen
 
-53 PNG originales verificados, 1920 × 1080. Numeración hasta060; saltos iniciales001,002,004–008 conservados. Ningún PNG renumerado, editado ni sobrescrito.
+54 PNG originales verificados, 1920 × 1080. Numeración hasta061; saltos iniciales001,002,004–008 conservados. Ningún PNG renumerado, editado ni sobrescrito.
 
 Desde010: Windows+ImprPant, detección por fecha/nombre en Pictures/Screenshots, revisión visual y copia con SHA256 idéntico.003 y009 son anteriores al cambio de método y permanecen intactos.056–059 fueron capturadas manualmente por el usuario en PowerShell;060 en Edge maximizado.
 
@@ -71,3 +71,8 @@ Repositorio público: https://github.com/joel1251/lumina-streaming-exam
 No quedan capturas adicionales previstas de pruebas o publicación. El informe institucional y su entrega corresponden al estudiante. No se generó Word ni PDF.
 
 Verificación final: 2026-12-17T19:40:12.740747+00:00. Integridad: evidence/resultados/captures-integrity.json.
+
+## Repositorio con apellido
+
+061_repositorio_romero_jhonny_publico.png: Edge maximizado, URL completa y visibilidad Public del repositorio https://github.com/joel1251/P2ExamenAplicaionesDistribuidasRomeroJhonny . PNG1920x1080, original conservado. La captura060 permanece historica. Total actualizado54PNG.
+

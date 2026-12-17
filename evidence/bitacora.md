@@ -519,3 +519,14 @@ Original conservado: C:\Users\JR\Pictures\Screenshots\Captura de pantalla (54).p
 
 ## Repositorio con apellido solicitado por el estudiante
 OpenAI Codex actualizó la presentación del README con Romero Jhonny, emblema local, tablas, enlaces y clonación. Destino autorizado: https://github.com/joel1251/P2ExamenAplicaionesDistribuidasRomeroJhonny . El código de aplicación permanece igual; no se repitieron las pruebas. Captura060 conserva la publicación inicial y permanece intacta. La asistencia IA continúa declarada.
+
+### 2026-12-17T19:46:20.572667+00:00 — 061_repositorio_romero_jhonny_publico.png
+Edge maximizado muestra el nuevo repositorio P2ExamenAplicaionesDistribuidasRomeroJhonny, URL, Public y codigo publicado.
+
+Nuevo repositorio P2ExamenAplicaionesDistribuidasRomeroJhonny visible como Public, URL completa, rama main, codigo y README con el nuevo enlace.
+
+La evidencia061 documenta el repositorio solicitado con el apellido Romero.060 permanece como registro historico de la publicacion inicial. PNG original1920x1080 sin edicion, original conservado.
+
+Original conservado: C:\Users\JR\Pictures\Screenshots\Captura de pantalla (55).png. Copia SHA-256 idéntica; PNG 1920x1080.
+
+Cierre actualizado:54PNG; evidencia061 revisada muestra el nuevo repositorio con apellido Romero. Original Screenshots/(55).png conservado, SHA256 identico.060 permanece intacta. README y guia actualizados.

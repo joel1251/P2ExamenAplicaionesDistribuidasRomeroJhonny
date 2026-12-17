@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-17T19:43:31.940725+00:00",
+  "reviewedAt": "2026-12-17T19:46:31.112670+00:00",
   "candidate": "LuminaStreaming_20261217T191434336209Z",
   "knownPrivateValuesChecked": 4,
   "findings": [],
@@ -314,8 +314,8 @@
     },
     {
       "path": "docs/GUIA_CAPTURAS.md",
-      "bytes": 25422,
-      "sha256": "41c52dfa1a5a2c6aaf3cc582278806a8bb260ebc43afb7330e1e811614be9100"
+      "bytes": 25732,
+      "sha256": "4b7da7a6a4615ab7ea16375e164aa8073a2c1954222bc2abd1cf16fb7db78b3a"
     },
     {
       "path": "docs/MATRIZ_CUMPLIMIENTO.csv",
@@ -329,13 +329,13 @@
     },
     {
       "path": "docs/NUMERACION_CAPTURAS.md",
-      "bytes": 2604,
-      "sha256": "af76d7c615bf7b93ebd3427a4d591f9aefaa80b240f924e87b2112edcb9cdbd0"
+      "bytes": 2760,
+      "sha256": "bdce9efc595212a5947da7dceef3a3994a40cd29bae7a94cfc2c3ab3da85a166"
     },
     {
       "path": "evidence/bitacora.md",
-      "bytes": 40522,
-      "sha256": "697a9eb53e7e040c7f98c7414cfe15c6b6aa7ffeb0343eb23d6feff02ce4e265"
+      "bytes": 41414,
+      "sha256": "e2571a3fec56ef1b643bb638dab8ce4c85fc34daddef0e295332b7edbb5da2e6"
     },
     {
       "path": "evidence/resultados/main-seed-baseline-before-ui-crud.json",
@@ -349,8 +349,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14045,
-      "sha256": "14f0768ba23dd692ef138e3e6c3870966a0a5dfceb7bfdb87fbd3a3b8ccc107a"
+      "bytes": 14180,
+      "sha256": "b4e274a8475f9bcf1c8f9e7fa253f4cdbd831bd0a52398d85ba8519a94120087"
     },
     {
       "path": "scripts/capture-evidence.py",

@@ -35,7 +35,7 @@ Examen práctico de Aplicaciones Distribuidas. Base docente NetflixDB, PostgreSQ
 | Reproducción desde ZIP y base nueva | **Aprobada** |
 | Código publicado frente al probado | **Hashes coincidentes** |
 | Secretos reales detectados en la copia revisada | **0** |
-| Capturas originales al cierre técnico | **53 PNG · 1920 × 1080** |
+| Capturas originales al cierre técnico | **54 PNG · 1920 × 1080** |
 
 > Resultados de ejecuciones guardadas del **17 de diciembre de 2026**. La integración utiliza un JWKS local controlado; el inicio real con Google/Auth0 se comprobó por separado.
 
@@ -214,4 +214,7 @@ Corrección técnica consultada: [MDN: efecto de Referrer-Policy sobre Origin](h
 
 ## Cierre de verificación
 
-53 capturas originales locales (hasta060; saltos documentados).056 unitarias32/32,057 integración41/41,058 persistencia PostgreSQL,059 reproducción limpia desde ZIP/base nueva y060 publicación pública. Código de aplicación publicado idéntico por SHA256 al ejecutado en la reproducción; cero secretos reales detectados. Pruebas con JWKS controlado y login real Google/Auth0 diferenciados. Índice técnico completo: docs/GUIA_CAPTURAS.md. Las imágenes privadas y credenciales permanecen fuera del repositorio. El informe lo elabora el estudiante.
+54 capturas originales locales (hasta061; saltos documentados).056 unitarias32/32,057 integración41/41,058 persistencia PostgreSQL,059 reproducción limpia desde ZIP/base nueva y060 publicación pública. Código de aplicación publicado idéntico por SHA256 al ejecutado en la reproducción; cero secretos reales detectados. Pruebas con JWKS controlado y login real Google/Auth0 diferenciados. Índice técnico completo: docs/GUIA_CAPTURAS.md. Las imágenes privadas y credenciales permanecen fuera del repositorio. El informe lo elabora el estudiante.
+
+La captura061 documenta el repositorio con apellido Romero;060 conserva la publicacion inicial. Total actualizado:54PNG originales.
+
