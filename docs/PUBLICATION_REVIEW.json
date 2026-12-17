@@ -1,0 +1,386 @@
+{
+  "reviewedAt": "2026-12-17T19:30:01.971647+00:00",
+  "candidate": "LuminaStreaming_20261217T191434336209Z",
+  "knownPrivateValuesChecked": 4,
+  "findings": [],
+  "payloadFiles": 40,
+  "reviewedTestFixtures": [
+    {
+      "file": "app/test/unit/domain.test.mjs",
+      "rule": "database_credentials_in_url",
+      "classification": "synthetic placeholder used to verify redaction"
+    },
+    {
+      "file": "app/test/unit/domain.test.mjs",
+      "rule": "database_credentials_in_url",
+      "classification": "synthetic placeholder used to verify redaction"
+    }
+  ],
+  "excluded": [
+    ".env",
+    "runtime",
+    "node_modules",
+    ".git",
+    "evidence/capturas",
+    "evidence/logs"
+  ],
+  "reproduction": {
+    "status": "PASSED",
+    "verifiedAt": "2026-12-17T19:23:35.177Z",
+    "archiveRelative": "delivery/LuminaStreaming_20261217T191434336209Z_20261217T191434336209Z.zip",
+    "archiveSha256": "6b67d92a644be409f2fc1b36c00cd4cfa67c16280075468b18de0d76ec88e8fc",
+    "extractedRelative": "runtime/repro_1914/lumina-streaming",
+    "database": "netflix_exam_test_repro1914",
+    "payloadFilesVerified": 39,
+    "allPayloadHashesMatched": true,
+    "envCopied": false,
+    "dependencyAudit": "found 0 vulnerabilities",
+    "unit": {
+      "tests": 32,
+      "passed": 32,
+      "failed": 0
+    },
+    "integration": {
+      "tests": 41,
+      "passed": 41,
+      "failed": 0,
+      "rowsRestoredExactly": true
+    },
+    "originalCounts": {
+      "movie": 12226,
+      "tv_show": 4875,
+      "season": 8900,
+      "view_summary": 38785
+    },
+    "demo": {
+      "verifiedExecutions": 2,
+      "idempotent": true,
+      "rows": [
+        {
+          "series_id": "4881",
+          "series_title": "Lúmina: Memorias de la Mitad del Mundo",
+          "season_id": "8905",
+          "season_title": "Ecuador: historias que conectan",
+          "runtime": "240",
+          "season_number": 1,
+          "tv_show_id": "4881"
+        }
+      ]
+    },
+    "secretReview": {
+      "unresolved": 0,
+      "reviewedSyntheticFixtures": 2
+    },
+    "verificationType": "Independent ZIP extraction; clean npm ci; fresh PostgreSQL database; real HTTP with controlled JWKS. Google/Auth0 real is documented separately.",
+    "testedCodeFiles": [
+      {
+        "path": "app/.env.example",
+        "bytes": 422,
+        "sha256": "952d51089efd3e39884c9fa5eb94aa146801423d5d76181a7b3b6506dc150704"
+      },
+      {
+        "path": "app/.npmrc",
+        "bytes": 27,
+        "sha256": "f75794397b15a9fbcb632aabc70a5e79dae62f12bffc364dd8eabfa97f6721af"
+      },
+      {
+        "path": "app/package-lock.json",
+        "bytes": 90126,
+        "sha256": "c915f3e6f9f2765bd417bb0986758205533ae240d6db153e7d46b9ac77298b39"
+      },
+      {
+        "path": "app/package.json",
+        "bytes": 591,
+        "sha256": "62e26dcf8dd07b4fa18843b4bd211ff1629bb61558acd93feec17361e4fc001c"
+      },
+      {
+        "path": "app/public/app.js",
+        "bytes": 21199,
+        "sha256": "c2eb3c3423cc044e15043038da4e17351cedda7e9ef0391e09e2f6cef4a81a1a"
+      },
+      {
+        "path": "app/public/index.html",
+        "bytes": 8731,
+        "sha256": "d8f37c831a1ec1c2de5562d7493198c7486be9125c06b68293db046a48829387"
+      },
+      {
+        "path": "app/public/mark.svg",
+        "bytes": 263,
+        "sha256": "a975594f587c105f7697c1f5ac7117ae7e2ff37545935666926a4ac9c48730b2"
+      },
+      {
+        "path": "app/public/styles.css",
+        "bytes": 16454,
+        "sha256": "7c438bba7650fb3739800b33629df747ca7e67f219df863568f7894bd54b6025"
+      },
+      {
+        "path": "app/src/application.mjs",
+        "bytes": 5474,
+        "sha256": "68bdcfb5a4f2396c2c00d352fb80177ddf3381a83b32357626551d84abc61c5d"
+      },
+      {
+        "path": "app/src/auth.mjs",
+        "bytes": 7360,
+        "sha256": "6210b85a4a04bb074be20aa7088ba53de4a83f1fa91afcb7bcf7cd33cd05548f"
+      },
+      {
+        "path": "app/src/config.mjs",
+        "bytes": 1464,
+        "sha256": "0dba50dcd63a54b8285ed6ffdee7480a8c4fa6da968093c835ce298e21dace35"
+      },
+      {
+        "path": "app/src/errors.mjs",
+        "bytes": 1840,
+        "sha256": "6173bb8f361dd02af6d91d8c424a28ff692f9d4773b004ce0c0bd9d471f8aa88"
+      },
+      {
+        "path": "app/src/events.mjs",
+        "bytes": 772,
+        "sha256": "692a1de1cf38cef8449d1bc873e582ecd9359700e871c3d744571c7794cf4231"
+      },
+      {
+        "path": "app/src/observability.mjs",
+        "bytes": 3250,
+        "sha256": "681d71d4ad178e4a73e880933bf74e7d803dc08900cde98fd3597303f74d91f3"
+      },
+      {
+        "path": "app/src/repositories.mjs",
+        "bytes": 7163,
+        "sha256": "5ec7d5dcdc8e267c030bc9fd8798b4f344e2e00c32910ef25b257bbf8ef416f2"
+      },
+      {
+        "path": "app/src/server.mjs",
+        "bytes": 839,
+        "sha256": "e827b2bb9147f008f01f0f48be8cac5bda38aead6a693864f239d863398cb2a9"
+      },
+      {
+        "path": "app/src/services.mjs",
+        "bytes": 2164,
+        "sha256": "e2d4c3a7b67923ba8b33d9fa6fa021dabbb8cb219d4ac2f0c998a1a73ff81116"
+      },
+      {
+        "path": "app/src/validation.mjs",
+        "bytes": 4047,
+        "sha256": "535f75563633839d69aad82dcb69c4cef6da4aa3eb78fc810b07e9814fbb9834"
+      },
+      {
+        "path": "app/test/integration/catalog.test.mjs",
+        "bytes": 24382,
+        "sha256": "310c1f4f43e9fc360a21ee355ab2dc4e3f0b615648d2c2275c29dc580d861ad3"
+      },
+      {
+        "path": "app/test/unit/domain.test.mjs",
+        "bytes": 6833,
+        "sha256": "b5736de88dfc791cc2794aca764f4cf6a8ff8a047fd4fe2fee51ae9bc98529cc"
+      },
+      {
+        "path": "app/test/unit/jwt.test.mjs",
+        "bytes": 3566,
+        "sha256": "22983901689374a59d743174bae985e6d531013e1668d5888c0d868b0a08b52b"
+      }
+    ],
+    "publishedApplicationHashesMatched": true
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 216,
+      "sha256": "858c2ec77037ef644998a84b6bd68d6bd79d10d7f5bcf4f7a24d2adebaae0f59"
+    },
+    {
+      "path": "app/.env.example",
+      "bytes": 422,
+      "sha256": "952d51089efd3e39884c9fa5eb94aa146801423d5d76181a7b3b6506dc150704"
+    },
+    {
+      "path": "app/.npmrc",
+      "bytes": 27,
+      "sha256": "f75794397b15a9fbcb632aabc70a5e79dae62f12bffc364dd8eabfa97f6721af"
+    },
+    {
+      "path": "app/package-lock.json",
+      "bytes": 90126,
+      "sha256": "c915f3e6f9f2765bd417bb0986758205533ae240d6db153e7d46b9ac77298b39"
+    },
+    {
+      "path": "app/package.json",
+      "bytes": 591,
+      "sha256": "62e26dcf8dd07b4fa18843b4bd211ff1629bb61558acd93feec17361e4fc001c"
+    },
+    {
+      "path": "app/public/app.js",
+      "bytes": 21199,
+      "sha256": "c2eb3c3423cc044e15043038da4e17351cedda7e9ef0391e09e2f6cef4a81a1a"
+    },
+    {
+      "path": "app/public/index.html",
+      "bytes": 8731,
+      "sha256": "d8f37c831a1ec1c2de5562d7493198c7486be9125c06b68293db046a48829387"
+    },
+    {
+      "path": "app/public/mark.svg",
+      "bytes": 263,
+      "sha256": "a975594f587c105f7697c1f5ac7117ae7e2ff37545935666926a4ac9c48730b2"
+    },
+    {
+      "path": "app/public/styles.css",
+      "bytes": 16454,
+      "sha256": "7c438bba7650fb3739800b33629df747ca7e67f219df863568f7894bd54b6025"
+    },
+    {
+      "path": "app/src/application.mjs",
+      "bytes": 5474,
+      "sha256": "68bdcfb5a4f2396c2c00d352fb80177ddf3381a83b32357626551d84abc61c5d"
+    },
+    {
+      "path": "app/src/auth.mjs",
+      "bytes": 7360,
+      "sha256": "6210b85a4a04bb074be20aa7088ba53de4a83f1fa91afcb7bcf7cd33cd05548f"
+    },
+    {
+      "path": "app/src/config.mjs",
+      "bytes": 1464,
+      "sha256": "0dba50dcd63a54b8285ed6ffdee7480a8c4fa6da968093c835ce298e21dace35"
+    },
+    {
+      "path": "app/src/errors.mjs",
+      "bytes": 1840,
+      "sha256": "6173bb8f361dd02af6d91d8c424a28ff692f9d4773b004ce0c0bd9d471f8aa88"
+    },
+    {
+      "path": "app/src/events.mjs",
+      "bytes": 772,
+      "sha256": "692a1de1cf38cef8449d1bc873e582ecd9359700e871c3d744571c7794cf4231"
+    },
+    {
+      "path": "app/src/observability.mjs",
+      "bytes": 3250,
+      "sha256": "681d71d4ad178e4a73e880933bf74e7d803dc08900cde98fd3597303f74d91f3"
+    },
+    {
+      "path": "app/src/repositories.mjs",
+      "bytes": 7163,
+      "sha256": "5ec7d5dcdc8e267c030bc9fd8798b4f344e2e00c32910ef25b257bbf8ef416f2"
+    },
+    {
+      "path": "app/src/server.mjs",
+      "bytes": 839,
+      "sha256": "e827b2bb9147f008f01f0f48be8cac5bda38aead6a693864f239d863398cb2a9"
+    },
+    {
+      "path": "app/src/services.mjs",
+      "bytes": 2164,
+      "sha256": "e2d4c3a7b67923ba8b33d9fa6fa021dabbb8cb219d4ac2f0c998a1a73ff81116"
+    },
+    {
+      "path": "app/src/validation.mjs",
+      "bytes": 4047,
+      "sha256": "535f75563633839d69aad82dcb69c4cef6da4aa3eb78fc810b07e9814fbb9834"
+    },
+    {
+      "path": "app/test/integration/catalog.test.mjs",
+      "bytes": 24382,
+      "sha256": "310c1f4f43e9fc360a21ee355ab2dc4e3f0b615648d2c2275c29dc580d861ad3"
+    },
+    {
+      "path": "app/test/unit/domain.test.mjs",
+      "bytes": 6833,
+      "sha256": "b5736de88dfc791cc2794aca764f4cf6a8ff8a047fd4fe2fee51ae9bc98529cc"
+    },
+    {
+      "path": "app/test/unit/jwt.test.mjs",
+      "bytes": 3566,
+      "sha256": "22983901689374a59d743174bae985e6d531013e1668d5888c0d868b0a08b52b"
+    },
+    {
+      "path": "database/demo-lumina.sql",
+      "bytes": 906,
+      "sha256": "27a8132088db910988d5c9b7c0e0431b73c75e5b98b06618f470391658f4dba4"
+    },
+    {
+      "path": "database/originales/netflixdb-postgres.sql",
+      "bytes": 8603801,
+      "sha256": "0d2089005e97235c6a0eb7151296435799595e070d16a2626343c65d810bd3c7"
+    },
+    {
+      "path": "database/originales/PROCEDENCIA.json",
+      "bytes": 545,
+      "sha256": "2828e8a5511c5f2058c46a5d5892028ad2afbe00ccfb526c74d80cedd5d4dab5"
+    },
+    {
+      "path": "docs/ARQUITECTURA.md",
+      "bytes": 3723,
+      "sha256": "a8c603a6ba869c1a2584850ad3645e0fd6d7abe6d586f1b52b7ee4d5c57e9a57"
+    },
+    {
+      "path": "docs/GUIA_CAPTURAS.md",
+      "bytes": 22181,
+      "sha256": "4b38cc034badf369e47d95ce0fffed96d4f790843a264d06687711976e9b1b9e"
+    },
+    {
+      "path": "docs/MATRIZ_CUMPLIMIENTO.csv",
+      "bytes": 2389,
+      "sha256": "b391663213cd33783aa44f5a4f645c988e6fa5ca319e0530a1436bd49b7bf33d"
+    },
+    {
+      "path": "docs/MATRIZ_REQUISITOS.md",
+      "bytes": 1284,
+      "sha256": "380faab29dda5735c2ba1f099980ee3ac78be7b8f636a8f73307412e14209f50"
+    },
+    {
+      "path": "docs/NUMERACION_CAPTURAS.md",
+      "bytes": 2078,
+      "sha256": "24b9bf6e208ccd0ad3f8065b976775cf342858ddebe9df6e6773c57ac1b7ee4a"
+    },
+    {
+      "path": "evidence/bitacora.md",
+      "bytes": 38597,
+      "sha256": "e6905f4ebea98906c2e1e6c0d222effaa2070f3d3ce6022ea46959c2668bbff2"
+    },
+    {
+      "path": "evidence/resultados/main-seed-baseline-before-ui-crud.json",
+      "bytes": 5462,
+      "sha256": "04880684bccb89acb7fd71a868a429da2829f644b38b9524f9e63d9b211446dd"
+    },
+    {
+      "path": "infra/observabilidad/compose.yml",
+      "bytes": 598,
+      "sha256": "d63582cda164b4211a2304e16a776169f3c9d545e794d7397116f1671faf4363"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10287,
+      "sha256": "bf6147ac294667d9cf9ba9a3b6dc2bb7e45c61b1cf6b2fd5d98f99f94b130d0a"
+    },
+    {
+      "path": "scripts/capture-evidence.py",
+      "bytes": 6054,
+      "sha256": "8c32c41f383eef5575e1d529859ba4692b4bf036160e0066bc34bd819a1b2b7f"
+    },
+    {
+      "path": "scripts/configure-auth0.mjs",
+      "bytes": 2505,
+      "sha256": "044061e0ac4d55623c1aad3b5d6de9615affa52f9d0191b360ec97b436dad352"
+    },
+    {
+      "path": "scripts/prepare-delivery.py",
+      "bytes": 6210,
+      "sha256": "2974c0b4b67732d0298de4422cdb5b3fb5bff27ce859a63e29214b812f3c3b9a"
+    },
+    {
+      "path": "scripts/setup-postgres.ps1",
+      "bytes": 4363,
+      "sha256": "da71ab31bd304ae4eebaeb76e2a62b8fe8a0f20cb4c2180c8c4c8a67ec637a66"
+    },
+    {
+      "path": "scripts/verify-runtime.mjs",
+      "bytes": 5299,
+      "sha256": "253183cc6e0c510e26f8365070976fef84e9d13cbf00b7f0faba2124a908d3da"
+    },
+    {
+      "path": "scripts/verify-terminal.ps1",
+      "bytes": 7539,
+      "sha256": "b2acb9923d951d00be82d6114ecd592ada7c2b9acb4ef591990394742fbf876f"
+    }
+  ]
+}

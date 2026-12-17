@@ -1,0 +1,20 @@
+name: lumina-exam-observability
+services:
+  telemetry:
+    image: grafana/otel-lgtm@sha256:1b852b77d7bcadb7699bfe7c78a51d059dff85168de674728cf7abf4474645e5
+    container_name: lumina-exam-observability
+    ports:
+      - "127.0.0.1:3101:3000"
+      - "127.0.0.1:4320:4318"
+      - "127.0.0.1:3103:3100"
+    environment:
+      ENABLE_LOGS_ALL: "true"
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_USERS_VIEWERS_CAN_EDIT: "true"
+    volumes:
+      - telemetry-data:/data
+    mem_limit: 1600m
+volumes:
+  telemetry-data:
+    name: lumina-exam-telemetry-data

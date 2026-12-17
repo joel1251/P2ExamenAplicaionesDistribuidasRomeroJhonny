@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+runtime/
+*.key
+*.pem
+*.log
+app/logs/
+delivery/
+evidence/capturas/
+evidence/logs/
+evidence/resultados/*
+!evidence/resultados/*main-seed-baseline-before-ui-crud.json

@@ -1,0 +1,15 @@
+{
+  "source": "Archivos proporcionados por el usuario en Downloads",
+  "hashes": {
+    "netflixdb-postgres.sql": "0d2089005e97235c6a0eb7151296435799595e070d16a2626343c65d810bd3c7",
+    "netflixdb-mysql.sql": "b86df8d3ec1c1b601716dd4852900429ebf7e3bd7a0202c6645f2f2074e40b85",
+    "NetflixDB_SQLServer.sql": "802e6f9f2da085e54442ea9533c55159d54981bee342e52499812e76ad277b0e"
+  },
+  "selected": "netflixdb-postgres.sql",
+  "expectedRows": {
+    "movie": 12226,
+    "tv_show": 4875,
+    "season": 8900,
+    "view_summary": 38785
+  }
+}

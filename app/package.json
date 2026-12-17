@@ -1,0 +1,23 @@
+{
+  "name": "lumina-streaming-exam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.mjs",
+    "test": "node --env-file=.env --test test/unit/*.test.mjs",
+    "test:integration": "node --env-file=.env --test --test-concurrency=1 test/integration/*.test.mjs"
+  },
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "express-openid-connect": "3.4.1",
+    "express-session": "1.19.0",
+    "helmet": "9.0.0",
+    "jose": "6.3.1",
+    "pg": "8.23.1"
+  }
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10121d">
+  <title>Lúmina · Historias que conectan</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Lúmina, inicio"><img src="/mark.svg" alt="">lúmina<span>CATÁLOGO</span></a>
+    <nav aria-label="Navegación principal">
+      <button class="nav-button active" data-view="explore">Explorar</button>
+      <button class="nav-button" data-view="stats">Tendencias</button>
+      <button class="nav-button" data-view="admin" id="adminNav" hidden>Administrar</button>
+    </nav>
+    <div id="accountArea" class="account"><a class="button compact" href="/auth/login">Iniciar sesión <span>↗</span></a></div>
+  </header>
+  <main>
+    <section id="exploreView" class="view">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> UN UNIVERSO DE HISTORIAS</div>
+          <h1>Tu próxima<br>gran <em>historia.</em></h1>
+          <p>Películas que se quedan contigo. Series que abren otros mundos.<br class="wide-only"> Encuentra algo que merezca tu tiempo.</p>
+          <div class="hero-actions"><a class="button" href="#catalog">Explorar catálogo <span>↓</span></a><button class="button subtle" data-view="stats">Ver tendencias <span>↗</span></button></div>
+          <div class="metrics"><div><strong id="movieCount">—</strong><span>películas</span></div><div><strong id="seriesCount">—</strong><span>series</span></div><div><strong id="seasonCount">—</strong><span>temporadas</span></div></div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet"><span class="planet-band"></span></div><span class="spark spark-one">✦</span><span class="spark spark-two">+</span><div class="art-caption"><span>LA CURIOSIDAD<br>MARCA EL CAMINO.</span><b>01 / ∞</b></div></div>
+      </section>
+      <section id="catalog" class="catalog-section">
+        <div class="section-title"><div><div class="eyebrow muted">ELIGE TU SIGUIENTE HISTORIA</div><h2>Todo por descubrir<span class="small-dot">.</span></h2></div><span id="catalogSummary" class="section-note">Cargando catálogo…</span></div>
+        <div class="catalog-toolbar">
+          <div class="tabs" role="group" aria-label="Tipo de contenido"><button class="chip selected" data-kind="all">Todo</button><button class="chip" data-kind="movie">Películas</button><button class="chip" data-kind="series">Series</button></div>
+          <form id="searchForm" class="search"><label class="sr-only" for="search">Buscar por título</label><span>⌕</span><input id="search" name="q" type="search" maxlength="120" placeholder="Una historia, un título…" autocomplete="off"><button type="submit" aria-label="Buscar">↵</button></form>
+        </div>
+        <div id="catalogGrid" class="catalog-grid" aria-live="polite"></div>
+        <div class="pagination"><button class="button subtle compact" id="previousPage" disabled>← Anterior</button><span id="pageLabel">Página 1</span><button class="button subtle compact" id="nextPage">Siguiente →</button></div>
+        <div id="welcomeBanner" class="welcome-banner"><div><strong>Hay mucho más al otro lado.</strong><p>Accede a detalles, temporadas y tendencias con tu cuenta.</p></div><div class="row"><a class="button subtle" href="/auth/login?provider=google">Continuar con Google</a><a class="button" href="/auth/login">Entrar con Auth0 ↗</a></div></div>
+      </section>
+    </section>
+    <section id="statsView" class="view content-view" hidden>
+      <div class="eyebrow muted">LAS HISTORIAS EN NÚMEROS</div><div class="section-title"><h1 class="page-title">En el radar<span class="small-dot">.</span></h1><button class="button subtle compact" data-view="explore">Volver al catálogo</button></div>
+      <p class="lead">Descubre los títulos con más visualizaciones en un periodo concreto.</p>
+      <div class="filter-row"><label>Periodo<select id="duration"><option value="WEEKLY">Semanal</option><option value="SEMI_ANNUALLY">Semestral</option></select></label><label>Fecha de cierre<select id="period"></select></label><span id="statsPeriod" class="section-note"></span></div>
+      <div id="statsTotals" class="stats-totals"></div><div class="panel"><div class="section-title"><h2>Las diez más vistas</h2><span class="tag">NETFLIXDB · VIEW_SUMMARY</span></div><div id="topChart"></div></div>
+    </section>
+    <section id="adminView" class="view content-view" hidden>
+      <div class="eyebrow muted">ESPACIO DE CONTENIDO</div><div class="section-title"><h1 class="page-title">Dale forma al catálogo<span class="small-dot">.</span></h1><button id="bundleButton" class="button subtle">Serie + primera temporada ↗</button></div><p class="lead">Administra películas, series y temporadas. Cada cambio se guarda en el catálogo.</p>
+      <div class="admin-toolbar"><label class="sr-only" for="adminKind">Contenido a administrar</label><select id="adminKind"><option value="movie">Películas</option><option value="series">Series</option><option value="season">Temporadas</option></select><form id="adminSearchForm" class="search"><label class="sr-only" for="adminSearch">Buscar contenido para administrar</label><span>⌕</span><input id="adminSearch" placeholder="Buscar por título…" maxlength="120"><button type="submit" aria-label="Buscar">↵</button></form><button id="createButton" class="button">+ Crear película</button></div>
+      <div class="panel table-wrap"><table><thead><tr><th>ID</th><th>Título</th><th id="adminExtraHeading">Idioma</th><th>Último cambio</th><th class="right">Acciones</th></tr></thead><tbody id="adminRows"></tbody></table></div>
+      <div class="pagination"><button id="adminPrevious" class="button subtle compact">← Anterior</button><span id="adminPageLabel"></span><button id="adminNext" class="button subtle compact">Siguiente →</button></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="/">lúmina<span>HISTORIAS QUE CONECTAN</span></a><span>Una experiencia de catálogo · ESPE / Aplicaciones Distribuidas</span><span>NetflixDB · Proyecto académico</span></footer>
+  <dialog id="detailDialog" class="detail-dialog"><button class="close-dialog" aria-label="Cerrar detalle">×</button><div id="detailContent"></div></dialog>
+  <dialog id="editDialog"><button class="close-dialog" aria-label="Cerrar formulario">×</button><div class="eyebrow muted">ADMINISTRACIÓN DEL CATÁLOGO</div><h2 id="editTitle"></h2><form id="editForm"><div id="editFields" class="form-grid"></div><p id="editError" class="form-error" role="alert"></p><div class="dialog-actions"><button class="button subtle" type="button" data-close>Cancelar</button><button class="button" type="submit">Guardar cambios ↗</button></div></form></dialog>
+  <dialog id="bundleDialog"><button class="close-dialog" aria-label="Cerrar formulario">×</button><div class="eyebrow muted">UN SOLO PASO, UNA HISTORIA COMPLETA</div><h2>Serie + primera temporada</h2><p class="lead">La serie y su temporada se guardan juntas. Si una operación falla, ninguna queda a medias.</p><form id="bundleForm"><div class="form-grid"><label class="full">Título de la serie<input name="seriesTitle" required maxlength="255"></label><label>Idioma<input name="locale" maxlength="10" placeholder="es"></label><label>Fecha de estreno<input name="releaseDate" type="date"></label><label class="full">Título de la primera temporada<input name="seasonTitle" required maxlength="255"></label><label>Número de temporada<input name="seasonNumber" type="number" min="0" step="1" value="1" required></label><label>Duración total (minutos)<input name="runtime" type="number" min="0" step="1"></label></div><p id="bundleError" class="form-error" role="alert"></p><div class="dialog-actions"><button class="button subtle" type="button" data-close>Cancelar</button><button class="button">Crear serie y temporada ↗</button></div></form></dialog>
+  <dialog id="sessionDialog"><button class="close-dialog" aria-label="Cerrar sesión informativa">×</button><div class="eyebrow muted">TU ACCESO</div><h2>Una sesión, tus permisos</h2><p class="lead">Información verificada por el servidor. La credencial completa se mantiene oculta.</p><div id="claimsContent" class="claims"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

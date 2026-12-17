@@ -1,0 +1,177 @@
+{
+  "executedAt": "2026-12-17T18:20:23.906Z",
+  "database": "netflix_exam",
+  "type": "live_read_only_checks",
+  "queries": [
+    {
+      "sql": "SELECT count(*)::int AS rows,md5(string_agg(md5(row_to_json(t)::text), '' ORDER BY id)) AS digest FROM movie t",
+      "table": "movie",
+      "rows": 12226,
+      "digest": "e00c998fe52d42495cfdddb4a399abe0"
+    },
+    {
+      "sql": "SELECT count(*)::int AS rows,md5(string_agg(md5(row_to_json(t)::text), '' ORDER BY id)) AS digest FROM tv_show t",
+      "table": "tv_show",
+      "rows": 4875,
+      "digest": "8ef5976d05fd1c628d379c9d6e6a6b05"
+    },
+    {
+      "sql": "SELECT count(*)::int AS rows,md5(string_agg(md5(row_to_json(t)::text), '' ORDER BY id)) AS digest FROM season t",
+      "table": "season",
+      "rows": 8900,
+      "digest": "bcfbeb89470a5c21996f13cf267ad5d7"
+    },
+    {
+      "sql": "SELECT count(*)::int AS rows,md5(string_agg(md5(row_to_json(t)::text), '' ORDER BY id)) AS digest FROM view_summary t",
+      "table": "view_summary",
+      "rows": 38785,
+      "digest": "7667f09bab76665d400e4ae09ed72afa"
+    },
+    {
+      "sql": "SELECT end_date,count(*)::int AS records,sum(views)::text AS views,sum(hours_viewed)::text AS hours_viewed FROM view_summary WHERE duration=$1 GROUP BY end_date ORDER BY end_date DESC LIMIT 1",
+      "parameters": [
+        "WEEKLY"
+      ],
+      "result": [
+        {
+          "end_date": "2026-10-18T05:00:00.000Z",
+          "records": 40,
+          "views": "180200000",
+          "hours_viewed": "572500000"
+        }
+      ]
+    },
+    {
+      "sql": "SELECT end_date,count(*)::int AS records,sum(views)::text AS views,sum(hours_viewed)::text AS hours_viewed FROM view_summary WHERE duration=$1 GROUP BY end_date ORDER BY end_date DESC LIMIT 1",
+      "parameters": [
+        "SEMI_ANNUALLY"
+      ],
+      "result": [
+        {
+          "end_date": "2024-06-30T05:00:00.000Z",
+          "records": 15972,
+          "views": "23850700000",
+          "hours_viewed": "91133900000"
+        }
+      ]
+    }
+  ],
+  "http": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "requestId": "e5796b4b-5fa1-472c-90ad-bfcb1f5262ba",
+      "body": {
+        "status": "ok",
+        "service": "lumina-streaming",
+        "database": "netflix_exam",
+        "authenticationConfigured": true
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/featured",
+      "status": 200,
+      "requestId": "64a6d147-8c98-4b28-bbb3-218ef8b4c602",
+      "body": {
+        "count": 8,
+        "counts": {
+          "movies": 12226,
+          "series": 4875,
+          "seasons": 8900,
+          "summaries": 38785
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/catalog",
+      "status": 401,
+      "requestId": "7ffdd3f3-fca1-4655-b7e0-11473e8fa307",
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "Inicia sesión para acceder a este recurso.",
+          "requestId": "7ffdd3f3-fca1-4655-b7e0-11473e8fa307"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/stats",
+      "status": 401,
+      "requestId": "1f25db4f-4708-4bd6-820f-3443d74e57cd",
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "Inicia sesión para acceder a este recurso.",
+          "requestId": "1f25db4f-4708-4bd6-820f-3443d74e57cd"
+        }
+      }
+    }
+  ],
+  "logs": {
+    "requestId": "1f076b72-e39b-4d74-be15-e139771bc3d2",
+    "query": "{service_name=\"lumina-streaming\"} | json | requestId=\"1f076b72-e39b-4d74-be15-e139771bc3d2\"",
+    "httpStatus": 200,
+    "entries": [
+      {
+        "timestamp": "1797531448034000000",
+        "requestId": "1f076b72-e39b-4d74-be15-e139771bc3d2",
+        "method": "GET",
+        "route": "/api/stats",
+        "result": "started",
+        "@timestamp": "2026-12-17T18:17:28.034Z",
+        "level": "INFO",
+        "service": "lumina-streaming",
+        "environment": "examen",
+        "operation": "request.received"
+      },
+      {
+        "timestamp": "1797531448049000000",
+        "requestId": "1f076b72-e39b-4d74-be15-e139771bc3d2",
+        "method": "GET",
+        "route": "/api/stats",
+        "statusCode": 401,
+        "result": "rejected",
+        "code": "TOKEN_EXPIRED",
+        "@timestamp": "2026-12-17T18:17:28.049Z",
+        "level": "WARN",
+        "service": "lumina-streaming",
+        "environment": "examen",
+        "operation": "authentication.rejected"
+      },
+      {
+        "timestamp": "1797531448052000000",
+        "requestId": "1f076b72-e39b-4d74-be15-e139771bc3d2",
+        "method": "GET",
+        "route": "/api/stats",
+        "statusCode": 401,
+        "code": "TOKEN_EXPIRED",
+        "errorClass": "AppError",
+        "sqlstate": null,
+        "result": "error",
+        "@timestamp": "2026-12-17T18:17:28.052Z",
+        "level": "WARN",
+        "service": "lumina-streaming",
+        "environment": "examen",
+        "operation": "request.error"
+      },
+      {
+        "timestamp": "1797531448061000000",
+        "requestId": "1f076b72-e39b-4d74-be15-e139771bc3d2",
+        "method": "GET",
+        "route": "/api/stats",
+        "statusCode": 401,
+        "durationMs": 26.76,
+        "result": "rejected",
+        "@timestamp": "2026-12-17T18:17:28.061Z",
+        "level": "WARN",
+        "service": "lumina-streaming",
+        "environment": "examen",
+        "operation": "request.completed"
+      }
+    ]
+  }
+}
