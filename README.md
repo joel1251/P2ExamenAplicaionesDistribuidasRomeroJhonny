@@ -137,3 +137,7 @@ El detalle de cambios, fallos reales, correcciones, comandos y herramientas est�
 
 Corrección técnica consultada: [MDN: efecto de Referrer-Policy sobre Origin](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Referrer-Policy).
 
+
+## Cierre de verificación
+
+53 capturas originales locales (hasta060; saltos documentados).056 unitarias32/32,057 integración41/41,058 persistencia PostgreSQL,059 reproducción limpia desde ZIP/base nueva y060 publicación pública. Código de aplicación publicado idéntico por SHA256 al ejecutado en la reproducción; cero secretos reales detectados. Pruebas con JWKS controlado y login real Google/Auth0 diferenciados. Índice técnico completo: docs/GUIA_CAPTURAS.md. Las imágenes privadas y credenciales permanecen fuera del repositorio. El informe lo elabora el estudiante.

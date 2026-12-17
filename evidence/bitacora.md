@@ -503,3 +503,16 @@ Original conservado: C:\Users\JR\Pictures\Screenshots\Captura de pantalla (53).p
 ZIP independiente extraído, npm ci sin vulnerabilidades; base nueva netflix_exam_test_repro1914; 32/32 unitarias y 41/41 integración con PostgreSQL real/JWKS controlado. Datos originales restaurados exactamente. SQL demostrativo idempotente aplicado dos veces. Respaldo: evidence/resultados/reproduction-validation.json y reproduction-*.txt. Captura059 revisada; original Screenshots/(53).png intacto.
 
 Revisión de secretos: 0 hallazgos reales; dos URI con contraseña literal PRIVATE son fixtures sintéticos de redacción en domain.test.mjs. Se excluyen .env, runtime, dependencias, logs y todas las fotografías. Autorización expresa del usuario para publicar únicamente el examen. Repositorio creado: https://github.com/joel1251/lumina-streaming-exam. La publicación de código se verificará con GitHub.
+
+### 2026-12-17T19:39:28.141415+00:00 — 060_repositorio_publico_github.png
+Edge maximizado muestra repositorio publico autorizado, codigo e instrucciones del examen despues de revisar secretos.
+
+Repositorio joel1251/lumina-streaming-exam visible como Public, rama main, commit a3eb4c6, carpetas del examen y enlace directo al inicio del README.
+
+Publicacion autorizada exclusivamente del examen tras auditoria sin secretos. No se incluyen .env, runtime, logs, dependencias ni capturas con datos de perfiles. Asistencia IA identificada en README, bitacora y autor del commit.
+
+Original conservado: C:\Users\JR\Pictures\Screenshots\Captura de pantalla (54).png. Copia SHA-256 idéntica; PNG 1920x1080.
+
+## Cierre de evidencias — 2026-12-17T19:40:12.740747+00:00
+
+53PNG verificados1920x1080, todos coinciden con manifiesto; originales nuevos conservados.059 y060 completan reproducción y publicación. GitHub confirmó isPrivate=false, main y carpetas exclusivas del examen. Repositorio: https://github.com/joel1251/lumina-streaming-exam . Asistencia de OpenAI Codex declarada; autor del commit OpenAI Codex, sin atribuir implementación al estudiante. Incidencia auxiliar Git por ruta larga resuelta con core.longpaths local al repositorio; no se cambió configuración global. El SQL docente conserva sus bytes/espacios originales. Guía, plan de49 y matriz actualizados por contenido real. Informe institucional pendiente del estudiante; no se generó Word/PDF.

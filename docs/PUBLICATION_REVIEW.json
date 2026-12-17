@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-17T19:30:01.971647+00:00",
+  "reviewedAt": "2026-12-17T19:40:16.578507+00:00",
   "candidate": "LuminaStreaming_20261217T191434336209Z",
   "knownPrivateValuesChecked": 4,
   "findings": [],
@@ -184,8 +184,8 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 216,
-      "sha256": "858c2ec77037ef644998a84b6bd68d6bd79d10d7f5bcf4f7a24d2adebaae0f59"
+      "bytes": 218,
+      "sha256": "860ad552a792d30e37310f6e99eb33c8fde1c1f32bfadcc0b8439f0b241b0d9f"
     },
     {
       "path": "app/.env.example",
@@ -314,13 +314,13 @@
     },
     {
       "path": "docs/GUIA_CAPTURAS.md",
-      "bytes": 22181,
-      "sha256": "4b38cc034badf369e47d95ce0fffed96d4f790843a264d06687711976e9b1b9e"
+      "bytes": 25422,
+      "sha256": "41c52dfa1a5a2c6aaf3cc582278806a8bb260ebc43afb7330e1e811614be9100"
     },
     {
       "path": "docs/MATRIZ_CUMPLIMIENTO.csv",
-      "bytes": 2389,
-      "sha256": "b391663213cd33783aa44f5a4f645c988e6fa5ca319e0530a1436bd49b7bf33d"
+      "bytes": 2444,
+      "sha256": "2210ce6a1a01aa13e793f97fd08ef614908275b53a541cd3ecf723c469ef55e9"
     },
     {
       "path": "docs/MATRIZ_REQUISITOS.md",
@@ -329,13 +329,13 @@
     },
     {
       "path": "docs/NUMERACION_CAPTURAS.md",
-      "bytes": 2078,
-      "sha256": "24b9bf6e208ccd0ad3f8065b976775cf342858ddebe9df6e6773c57ac1b7ee4a"
+      "bytes": 2604,
+      "sha256": "af76d7c615bf7b93ebd3427a4d591f9aefaa80b240f924e87b2112edcb9cdbd0"
     },
     {
       "path": "evidence/bitacora.md",
-      "bytes": 38597,
-      "sha256": "e6905f4ebea98906c2e1e6c0d222effaa2070f3d3ce6022ea46959c2668bbff2"
+      "bytes": 40077,
+      "sha256": "7ac6658e0c74eb0910ebeeb131d0ca07823a70eef87b154b41db3d78f36fe23e"
     },
     {
       "path": "evidence/resultados/main-seed-baseline-before-ui-crud.json",
@@ -349,8 +349,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10287,
-      "sha256": "bf6147ac294667d9cf9ba9a3b6dc2bb7e45c61b1cf6b2fd5d98f99f94b130d0a"
+      "bytes": 10875,
+      "sha256": "7c65ebc1752a2f89ec1005ddd394781475499728595a48afb7cad33bae7f9cbd"
     },
     {
       "path": "scripts/capture-evidence.py",

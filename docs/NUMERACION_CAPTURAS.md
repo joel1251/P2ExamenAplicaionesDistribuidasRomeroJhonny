@@ -19,3 +19,7 @@ Durante la recogida se descartaron para la copia dos fuentes: Screenshots/(45).p
 056procede de Screenshots/(49).png (unitarias32/32);058de(51).png (SQL/persistencia);057de(52).png (integración41/41). Se asignaron por contenido y por los pasos reservados, aunque057se recibió después de058. Todos los originales se conservaron.
 
 Estado comprobado 2026-12-17T19:14:33.215130+00:00: 51 PNG; máximo 058; ausentes 001, 002, 004, 005, 006, 007, 008.
+
+## Cierre verificado — 2026-12-17T19:40:12.740747+00:00
+
+Esta actualización sustituye los pendientes históricos anteriores:056–058 conservadas;059 reproducción limpia aprobada;060 repositorio público. Total53PNG, máximo060 y los mismos siete saltos iniciales. Código público: https://github.com/joel1251/lumina-streaming-exam . Reproducción real32/32 y41/41 sobre base nueva; sin .env copiado; resultados e integridad en evidence/resultados. No repetir pruebas ya completadas. Informe a cargo del estudiante.
