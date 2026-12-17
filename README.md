@@ -1,8 +1,82 @@
-Repositorio público: [https://github.com/joel1251/lumina-streaming-exam](https://github.com/joel1251/lumina-streaming-exam)
+Repositorio público: [P2ExamenAplicaionesDistribuidasRomeroJhonny](https://github.com/joel1251/P2ExamenAplicaionesDistribuidasRomeroJhonny)
 
-# Lúmina — plataforma de catálogo de streaming
+<div align="center">
+  <img src="app/public/mark.svg" alt="Emblema de Lúmina" width="88" />
+  <h1>LÚMINA</h1>
+  <p><strong>Historias que conectan</strong></p>
+  <h3>Examen práctico · Segundo parcial · Aplicaciones Distribuidas</h3>
+  <p><strong>Romero Jhonny</strong></p>
+  <p>Catálogo de streaming · Identidad federada · Transacciones · Observabilidad</p>
+  <p><a href="#inicio-rápido">Inicio rápido</a> · <a href="#pruebas-y-reproducción">Pruebas</a> · <a href="docs/ARQUITECTURA.md">Arquitectura</a> · <a href="docs/GUIA_CAPTURAS.md">Evidencias</a></p>
+</div>
+
+---
+
+## El proyecto
 
 Examen práctico de Aplicaciones Distribuidas. Base docente NetflixDB, PostgreSQL, Node.js/Express, Auth0 + Google y Grafana/Loki. Interfaz propia en HTML/CSS/JavaScript, con recursos SVG y composiciones CSS originales. Los trabajos anteriores se consultaron como referencia técnica y permanecieron intactos.
+
+| Área | Tecnología y propósito |
+| :--- | :--- |
+| **Interfaz** | HTML, CSS y JavaScript; catálogo y administración |
+| **Backend** | Node.js 22 y Express 5; API REST y validación |
+| **Persistencia** | PostgreSQL 18; integridad y SQL parametrizado |
+| **Seguridad** | Auth0 + Google, OAuth 2.0 / OIDC y JWT RS256 |
+| **Diseño** | SRP, DIP y patrón Observer para auditoría |
+| **Transacciones** | Serie + primera temporada con COMMIT / ROLLBACK |
+| **Observabilidad** | Grafana / Loki y correlación por `requestId` |
+
+### Resultados registrados
+
+| Verificación | Resultado |
+| :--- | :---: |
+| Pruebas unitarias | **32 / 32** |
+| Integración con HTTP y PostgreSQL | **41 / 41** |
+| Reproducción desde ZIP y base nueva | **Aprobada** |
+| Código publicado frente al probado | **Hashes coincidentes** |
+| Secretos reales detectados en la copia revisada | **0** |
+| Capturas originales al cierre técnico | **53 PNG · 1920 × 1080** |
+
+> Resultados de ejecuciones guardadas del **17 de diciembre de 2026**. La integración utiliza un JWKS local controlado; el inicio real con Google/Auth0 se comprobó por separado.
+
+## Inicio rápido
+
+Requisitos: **Node.js 22.12 o superior**, **PostgreSQL 18** y **Docker con Compose** para observabilidad. Los scripts están orientados a Windows y PowerShell.
+
+```powershell
+git clone https://github.com/joel1251/P2ExamenAplicaionesDistribuidasRomeroJhonny.git
+cd P2ExamenAplicaionesDistribuidasRomeroJhonny
+npm --prefix app ci
+powershell -NoProfile -File scripts/setup-postgres.ps1
+docker compose -f infra/observabilidad/compose.yml up -d
+```
+
+Completa los parámetros privados de Auth0 en `app/.env`, siguiendo [Auth0 y permisos](#auth0-y-permisos). Después inicia la aplicación:
+
+```powershell
+cd app
+npm start
+```
+
+### Organización
+
+```text
+app/
+  public/                 Interfaz y recursos originales
+  src/                    API, seguridad, servicios y repositorios
+  test/                   Pruebas unitarias e integración
+database/
+  originales/             SQL docente y procedencia
+  demo-lumina.sql          Demostración adicional idempotente
+infra/observabilidad/      Stack local Grafana / Loki
+scripts/                  Preparación y verificaciones
+docs/                     Arquitectura, matrices y guía de capturas
+evidence/                 Bitácora y referencia SQL publicable
+```
+
+Las capturas privadas, credenciales y archivos de ejecución permanecen en la carpeta local del examen. La asistencia de IA se declara en este README y en la bitácora.
+
+---
 
 ## Funcionalidades verificadas
 

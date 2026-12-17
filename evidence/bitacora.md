@@ -516,3 +516,6 @@ Original conservado: C:\Users\JR\Pictures\Screenshots\Captura de pantalla (54).p
 ## Cierre de evidencias — 2026-12-17T19:40:12.740747+00:00
 
 53PNG verificados1920x1080, todos coinciden con manifiesto; originales nuevos conservados.059 y060 completan reproducción y publicación. GitHub confirmó isPrivate=false, main y carpetas exclusivas del examen. Repositorio: https://github.com/joel1251/lumina-streaming-exam . Asistencia de OpenAI Codex declarada; autor del commit OpenAI Codex, sin atribuir implementación al estudiante. Incidencia auxiliar Git por ruta larga resuelta con core.longpaths local al repositorio; no se cambió configuración global. El SQL docente conserva sus bytes/espacios originales. Guía, plan de49 y matriz actualizados por contenido real. Informe institucional pendiente del estudiante; no se generó Word/PDF.
+
+## Repositorio con apellido solicitado por el estudiante
+OpenAI Codex actualizó la presentación del README con Romero Jhonny, emblema local, tablas, enlaces y clonación. Destino autorizado: https://github.com/joel1251/P2ExamenAplicaionesDistribuidasRomeroJhonny . El código de aplicación permanece igual; no se repitieron las pruebas. Captura060 conserva la publicación inicial y permanece intacta. La asistencia IA continúa declarada.

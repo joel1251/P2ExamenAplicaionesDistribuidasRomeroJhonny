@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-17T19:40:16.578507+00:00",
+  "reviewedAt": "2026-12-17T19:43:31.940725+00:00",
   "candidate": "LuminaStreaming_20261217T191434336209Z",
   "knownPrivateValuesChecked": 4,
   "findings": [],
@@ -334,8 +334,8 @@
     },
     {
       "path": "evidence/bitacora.md",
-      "bytes": 40077,
-      "sha256": "7ac6658e0c74eb0910ebeeb131d0ca07823a70eef87b154b41db3d78f36fe23e"
+      "bytes": 40522,
+      "sha256": "697a9eb53e7e040c7f98c7414cfe15c6b6aa7ffeb0343eb23d6feff02ce4e265"
     },
     {
       "path": "evidence/resultados/main-seed-baseline-before-ui-crud.json",
@@ -349,8 +349,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10875,
-      "sha256": "7c65ebc1752a2f89ec1005ddd394781475499728595a48afb7cad33bae7f9cbd"
+      "bytes": 14045,
+      "sha256": "14f0768ba23dd692ef138e3e6c3870966a0a5dfceb7bfdb87fbd3a3b8ccc107a"
     },
     {
       "path": "scripts/capture-evidence.py",
